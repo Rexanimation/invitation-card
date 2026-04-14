@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moonlit Vows | Digital Invitation</title>
+  <meta
+    name="description"
+    content="A playful minimal wedding invitation card with a gate-opening intro, couple-photo hero, image gallery, and interactive RSVP."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gate-intro" id="gateIntro" aria-hidden="false">
+    <div class="flower-shower" id="flowerShower" aria-hidden="true"></div>
+    <div class="gate-floral gate-floral-left" aria-hidden="true"></div>
+    <div class="gate-floral gate-floral-right" aria-hidden="true"></div>
+    <div class="gate-door gate-left"></div>
+    <div class="gate-door gate-right"></div>
+
+    <div class="gate-center">
+      <p class="gate-label">A small opening to forever</p>
+      <div class="gate-monogram">A&nbsp;&middot;&nbsp;M</div>
+      <p class="gate-names">Aarav &amp; Meera</p>
+      <p class="gate-hint">Tap the door knob to enter</p>
+    </div>
+
+    <button class="gate-knob" id="gateKnob" aria-label="Turn the door knob to open the invitation"></button>
+  </div>
+
+  <div class="page-wash" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="topbar">
+      <span class="brand-mark">Moonlit Vows</span>
+      <a href="#rsvp" class="top-link">RSVP</a>
+    </nav>
+
+    <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+    <div class="hero-photo-shell" aria-hidden="true">
+      <div class="hero-photo-backdrop"></div>
+      <img
+        class="hero-photo"
+        src="assets/couple-hero.jpg"
+        alt="Bride and groom portrait"
+      >
+    </div>
+
+    <div class="hero-grid">
+      <section class="hero-copy">
+        <p class="eyebrow">The wedding celebration of</p>
+        <h1 class="hero-title">
+          <span>Aarav</span>
+          <em>&</em>
+          <span>Meera</span>
+        </h1>
+        <p class="hero-text">
+          A playful evening of soft florals, warm lights, music, and a little bit of magic.
+          Come celebrate the beginning of our forever.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-button magnetic" data-scroll="#details">See Details</button>
+          <a href="#gallery" class="secondary-link">View Moments</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="scroll-cue">
+      <span class="scroll-line" aria-hidden="true"></span>
+      <span>Scroll to unfold the celebration</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="section story reveal" id="details">
+      <p class="section-label">Invitation</p>
+      <div class="story-layout">
+        <div class="story-lead">
+          <h2>
+            We are inviting our favorite people to a soft, joyful evening by the lake,
+            where vows meet laughter and the night feels light from the very first step.
+          </h2>
+        </div>
+
+        <div class="details-showcase">
+          <div class="details-photo">
+            <img src="assets/gallery-3.jpg" alt="Celebration image behind invitation details" loading="lazy">
+          </div>
+
+          <div class="details-card">
+            <p class="panel-overline">Ceremony Details</p>
+            <div class="panel-divider"></div>
+
+            <div class="details-list">
+              <div>
+                <h3>Date</h3>
+                <p>Monday, 21 December 2026</p>
+              </div>
+              <div>
+                <h3>Venue</h3>
+                <p>The Oberoi Udaivilas<br>Haridasji Ki Magri, Udaipur</p>
+              </div>
+              <div>
+                <h3>Dress Code</h3>
+                <p>Pastels, festive neutrals, and minimal evening elegance</p>
+              </div>
+              <div>
+                <h3>Little Note</h3>
+                <p>Please arrive early for welcome drinks and sunset portraits</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="gallery-header reveal">
+        <p class="section-label">A Few Frames</p>
+        <h2>Soft details, happy colors, and little moments we want to share with you.</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card card-tall reveal">
+          <img src="assets/couple-hero.jpg" alt="Romantic couple portrait" loading="lazy">
+          <figcaption>Little glances, big feelings.</figcaption>
+        </figure>
+
+        <figure class="gallery-card reveal">
+          <img src="assets/gallery-1.jpg" alt="Decorative wedding chair styling" loading="lazy">
+          <figcaption>Soft florals and pastel corners.</figcaption>
+        </figure>
+
+        <figure class="gallery-card reveal">
+          <img src="assets/gallery-2.jpg" alt="Elegant wedding table styling" loading="lazy">
+          <figcaption>A long table made for stories.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <p class="section-label reveal">Celebration Flow</p>
+      <div class="timeline-shell">
+        <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-time">6:30 PM</span>
+          <div class="timeline-body">
+            <h3>Arrival & Welcome Sips</h3>
+            <p>Step into the courtyard, find your people, and ease into the evening with a soft golden hour welcome.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-time">7:15 PM</span>
+          <div class="timeline-body">
+            <h3>The Ceremony</h3>
+            <p>Vows beneath florals, music in the air, and a simple little pause where forever begins.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-time">8:00 PM</span>
+          <div class="timeline-body">
+            <h3>Dinner & Toasts</h3>
+            <p>A warm meal, heartfelt speeches, and stories shared over soft lights and full hearts.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-time">9:30 PM</span>
+          <div class="timeline-body">
+            <h3>Dancing Under the Stars</h3>
+            <p>Music, desserts, and a joyful ending that feels like the start of something beautiful.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section atmosphere">
+      <div class="atmosphere-copy reveal">
+        <p class="section-label">Moodboard</p>
+        <h2>Playful, minimal, and full of warmth.</h2>
+        <p>
+          Think fresh florals, clean typography, curved forms, soft textures, and a celebration
+          that feels refined without losing its fun.
+        </p>
+        <ul class="detail-list">
+          <li>Live strings during guest arrival</li>
+          <li>Photo-friendly corners with soft pastel styling</li>
+          <li>Late-night dessert room and signature mocktails</li>
+        </ul>
+      </div>
+
+      <div class="atmosphere-visual reveal">
+        <div class="photo-stack">
+          <figure class="stack-card stack-back">
+            <img src="assets/gallery-2.jpg" alt="Wedding decor detail" loading="lazy">
+          </figure>
+          <figure class="stack-card stack-front">
+            <img src="assets/couple-hero.jpg" alt="Bride and groom portrait" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing reveal" id="rsvp">
+      <p class="section-label">Kindly Reply</p>
+      <h2>We would love to celebrate this evening with you.</h2>
+      <p class="closing-copy">
+        Please confirm your presence by 1 December 2026 and let us know if you will be joining us for the full celebration.
+      </p>
+      <div class="closing-actions">
+        <button class="primary-button magnetic" id="rsvpButtonBottom">Send RSVP</button>
+        <a href="#top" class="secondary-link">Back to the Beginning</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="rsvp-drawer" id="rsvpDrawer" aria-hidden="true" aria-labelledby="rsvpTitle">
+    <button class="drawer-close" id="drawerClose" aria-label="Close RSVP panel">&times;</button>
+    <p class="drawer-label">RSVP</p>
+    <h3 id="rsvpTitle">We cannot wait to celebrate with you.</h3>
+    <p>
+      Reply with your name and guest count by <strong>1 December 2026</strong>.
+      You can replace the contact details below with your own number, email, or RSVP form.
+    </p>
+    <div class="drawer-grid">
+      <div>
+        <span>WhatsApp</span>
+        <a href="https://wa.me/911234567890" target="_blank" rel="noreferrer">+91 12345 67890</a>
+      </div>
+      <div>
+        <span>Email</span>
+        <a href="mailto:rsvp@moonlitvows.com">rsvp@moonlitvows.com</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
